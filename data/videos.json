@@ -1,0 +1,1283 @@
+{
+  "channel": {
+    "name": "Football In the Numbers",
+    "id": "UCsG7OrMPR17yAfk06vEJjUg",
+    "url": "https://www.youtube.com/channel/UCsG7OrMPR17yAfk06vEJjUg",
+    "subscribeUrl": "https://www.youtube.com/channel/UCsG7OrMPR17yAfk06vEJjUg?sub_confirmation=1"
+  },
+  "excluded": [
+    {
+      "id": "auCFGMSGfPA",
+      "reason": "Private in the published log and superseded by _FnRV6mt8QU."
+    },
+    {
+      "id": "kytGQtrIC9E",
+      "reason": "Deleted and superseded by gmz7OPybY6Y."
+    }
+  ],
+  "videos": [
+    {
+      "id": "gmz7OPybY6Y",
+      "slug": "chiefs-bengals-week-14",
+      "title": "NFL's No. 1 Pass Offense vs No. 1 Scoring Defense: Chiefs at Bengals | Week 14 Preview",
+      "date": "2026-12-09",
+      "format": "short",
+      "statsLock": "stats_lock_daily_2026-12-09.txt",
+      "summary": "Week 14 at Paycor Stadium: the Bengals pass for 297.1 yards per game, 1st in the NFL, against a Chiefs defense allowing 15.5 points per game, the fewest in the NFL. Kansas City is 9-3 and Cincinnati is 8-4. Figures are through Week 13, all 12-game totals.",
+      "description": "Week 14 preview: Bengals at 297.1 passing yards per game versus the Chiefs at 15.5 points allowed per game. Locked figures and sources.",
+      "highlights": [
+        {
+          "value": "297.1",
+          "label": "Pass YPG",
+          "detail": "Bengals, 1st in the NFL (2nd: Green Bay 281.9)"
+        },
+        {
+          "value": "15.5",
+          "label": "PPG allowed",
+          "detail": "Chiefs, fewest in the NFL. 186 points allowed"
+        },
+        {
+          "value": "9-3",
+          "label": "Chiefs",
+          "detail": "Bengals are 8-4"
+        }
+      ],
+      "stats": [
+        {
+          "group": "The game",
+          "items": [
+            {
+              "label": "Matchup",
+              "value": "Chiefs at Bengals, Sunday Dec 13, 2026, 1:00 PM ET / 10:00 AM PT, Paycor Stadium (Cincinnati), FOX, NFL Week 14",
+              "lockQuote": "Chiefs at Bengals, Sunday Dec 13, 2026, 1:00 PM ET / 10:00 AM PT, Paycor Stadium (Cincinnati), FOX, NFL Week 14",
+              "sources": [
+                {
+                  "name": "ESPN game page",
+                  "url": "https://www.espn.com/nfl/game/_/gameId/401873119"
+                }
+              ]
+            },
+            {
+              "label": "Records",
+              "value": "Chiefs 9-3, Bengals 8-4",
+              "lockQuote": "Records: Chiefs 9-3, Bengals 8-4",
+              "sources": [
+                {
+                  "name": "ESPN standings",
+                  "url": "https://www.espn.com/nfl/standings"
+                }
+              ]
+            },
+            {
+              "label": "Playoff seeds",
+              "value": "Right now: Chiefs No. 5 seed, Bengals No. 6 seed. Denver (9-3) leads the AFC West over KC. Pittsburgh (8-4) leads the AFC North over CIN.",
+              "lockQuote": "Current AFC playoff seeds (ESPN standings): Chiefs No. 5 seed, Bengals No. 6 seed. Denver (9-3) leads the AFC West over KC; Pittsburgh (8-4) leads the AFC North over CIN.",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "ESPN standings",
+                  "url": "https://www.espn.com/nfl/standings"
+                }
+              ]
+            },
+            {
+              "label": "Sample",
+              "value": "Through Week 13, all 12-game totals. Neither team plays before Sunday.",
+              "lockQuote": "through Week 13, all 12-game totals; neither team plays before Sunday",
+              "sources": [
+                {
+                  "name": "ESPN game page",
+                  "url": "https://www.espn.com/nfl/game/_/gameId/401873119"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "group": "Bengals passing offense",
+          "items": [
+            {
+              "label": "Passing yards",
+              "value": "297.1 passing yards per game, 1st in the NFL (2nd: Green Bay 281.9)",
+              "lockQuote": "297.1 passing yards per game, 1st in the NFL (2nd: Green Bay 281.9)",
+              "sources": [
+                {
+                  "name": "ESPN offensive team stats",
+                  "url": "https://www.espn.com/nfl/stats/team/_/view/offense"
+                }
+              ]
+            },
+            {
+              "label": "Passing touchdowns",
+              "value": "30 passing touchdowns, 1st in the NFL (2nd: San Francisco 29)",
+              "lockQuote": "30 passing touchdowns, 1st in the NFL (2nd: San Francisco 29)",
+              "sources": [
+                {
+                  "name": "ESPN offensive team stats",
+                  "url": "https://www.espn.com/nfl/stats/team/_/view/offense"
+                }
+              ]
+            },
+            {
+              "label": "Completion percentage",
+              "value": "71.3% completion percentage, 1st in the NFL",
+              "lockQuote": "71.3% completion percentage, 1st in the NFL",
+              "sources": [
+                {
+                  "name": "ESPN offensive team stats",
+                  "url": "https://www.espn.com/nfl/stats/team/_/view/offense"
+                }
+              ]
+            },
+            {
+              "label": "Third down",
+              "value": "47.5% third-down conversion rate (47.52), 2nd in the NFL (1st: San Francisco 51.5)",
+              "lockQuote": "47.5% third-down conversion rate (47.52), 2nd in the NFL (1st: San Francisco 51.5)",
+              "sources": [
+                {
+                  "name": "ESPN offensive team stats",
+                  "url": "https://www.espn.com/nfl/stats/team/_/view/offense"
+                }
+              ]
+            },
+            {
+              "label": "Rushing",
+              "value": "81.8 rushing yards per game, 30th in the NFL (3rd-fewest)",
+              "lockQuote": "81.8 rushing yards per game, 30th in the NFL (3rd-fewest)",
+              "sources": [
+                {
+                  "name": "ESPN offensive team stats",
+                  "url": "https://www.espn.com/nfl/stats/team/_/view/offense"
+                }
+              ]
+            },
+            {
+              "label": "Joe Burrow",
+              "value": "Joe Burrow: 317 of 445, 3,542 yards, 30 TD, 7 INT",
+              "lockQuote": "Joe Burrow: 317 of 445, 3,542 yards, 30 TD, 7 INT",
+              "sources": [
+                {
+                  "name": "ESPN game page",
+                  "url": "https://www.espn.com/nfl/game/_/gameId/401873119"
+                }
+              ]
+            },
+            {
+              "label": "Ja'Marr Chase",
+              "value": "Ja'Marr Chase: 82 receptions, 1,096 yards, 7 TD",
+              "lockQuote": "Ja'Marr Chase: 82 receptions, 1,096 yards, 7 TD",
+              "sources": [
+                {
+                  "name": "ESPN game page",
+                  "url": "https://www.espn.com/nfl/game/_/gameId/401873119"
+                }
+              ]
+            },
+            {
+              "label": "Week 13",
+              "value": "Week 13: Bengals lost 27-10 at Cleveland (Dec 6)",
+              "lockQuote": "Week 13: Bengals lost 27-10 at Cleveland (Dec 6)",
+              "sources": [
+                {
+                  "name": "ESPN Bengals schedule",
+                  "url": "https://www.espn.com/nfl/team/schedule/_/name/cin"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "group": "Chiefs defense",
+          "items": [
+            {
+              "label": "Points allowed",
+              "value": "186 points allowed, 15.5 points per game, fewest in the NFL (2nd: Minnesota 192)",
+              "lockQuote": "186 points allowed = 15.5 points per game, fewest in the NFL (2nd: Minnesota 192)",
+              "sources": [
+                {
+                  "name": "ESPN defensive team stats",
+                  "url": "https://www.espn.com/nfl/stats/team/_/view/defense"
+                }
+              ]
+            },
+            {
+              "label": "Passing touchdowns allowed",
+              "value": "9 passing touchdowns allowed, fewest in the NFL (2nd: Minnesota 11)",
+              "lockQuote": "9 passing touchdowns allowed, fewest in the NFL (2nd: Minnesota 11)",
+              "sources": [
+                {
+                  "name": "ESPN defensive team stats",
+                  "url": "https://www.espn.com/nfl/stats/team/_/view/defense"
+                }
+              ]
+            },
+            {
+              "label": "Passer rating allowed",
+              "value": "75.6 opponent passer rating, lowest in the NFL",
+              "lockQuote": "75.6 opponent passer rating, lowest in the NFL",
+              "sources": [
+                {
+                  "name": "ESPN defensive team stats",
+                  "url": "https://www.espn.com/nfl/stats/team/_/view/defense"
+                }
+              ]
+            },
+            {
+              "label": "Last five games",
+              "value": "Last five games, points allowed: 12 (NYJ), 13 (at ATL), 7 (ARI), 13 (at BUF, a 13-10 loss), 10 (at LAR, a 17-10 win). 55 total, 11.0 per game. No opponent scored more than 13 in that stretch.",
+              "lockQuote": "Last five games, points allowed: 12 (NYJ), 13 (at ATL), 7 (ARI), 13 (at BUF, a 13-10 loss), 10 (at LAR, a 17-10 win) = 55 total, 11.0 per game; no opponent scored more than 13 in that stretch.",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "ESPN defensive team stats",
+                  "url": "https://www.espn.com/nfl/stats/team/_/view/defense"
+                },
+                {
+                  "name": "ESPN Chiefs schedule",
+                  "url": "https://www.espn.com/nfl/team/schedule/_/name/kc"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "group": "Chiefs offense",
+          "items": [
+            {
+              "label": "Sacks allowed",
+              "value": "Kansas City has allowed 14 sacks, fewest in the NFL (2nd: Denver 16)",
+              "lockQuote": "Kansas City has allowed 14 sacks, fewest in the NFL (2nd: Denver 16)",
+              "sources": [
+                {
+                  "name": "ESPN offensive team stats",
+                  "url": "https://www.espn.com/nfl/stats/team/_/view/offense"
+                }
+              ]
+            },
+            {
+              "label": "Patrick Mahomes",
+              "value": "Patrick Mahomes: 270 of 409, 3,198 yards, 22 TD, 6 INT",
+              "lockQuote": "Patrick Mahomes: 270 of 409, 3,198 yards, 22 TD, 6 INT",
+              "sources": [
+                {
+                  "name": "ESPN game page",
+                  "url": "https://www.espn.com/nfl/game/_/gameId/401873119"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "_FnRV6mt8QU",
+      "slug": "seahawks-208-rush-yards",
+      "title": "Seahawks Run for 208, Score 29 Straight in 36-10 Rout of Cowboys | MNF Week 13",
+      "date": "2026-12-08",
+      "format": "short",
+      "statsLock": "stats_lock_daily_2026-12-08.txt",
+      "summary": "Monday Night Football, Week 13, at Lumen Field: Seahawks 36, Cowboys 10. Seattle rushed for 208 yards and scored the final 29 points after trailing 10-7. These are the figures locked for this short.",
+      "description": "Seahawks 36, Cowboys 10 on Monday night: 208 rushing yards and 29 unanswered points. Locked box-score figures and sources.",
+      "highlights": [
+        {
+          "value": "208",
+          "label": "Rush yards",
+          "detail": "41 attempts, 5.1 yards per rush"
+        },
+        {
+          "value": "36-10",
+          "label": "Final",
+          "detail": "Seahawks 7-5, Cowboys 5-8"
+        },
+        {
+          "value": "29",
+          "label": "Straight points",
+          "detail": "after trailing 10-7"
+        }
+      ],
+      "stats": [
+        {
+          "group": "The game",
+          "items": [
+            {
+              "label": "Final",
+              "value": "Seahawks 36, Cowboys 10. Monday Night Football, NFL Week 13, Mon Dec 7, 2026, Lumen Field, Seattle.",
+              "lockQuote": "Final: Seahawks 36, Cowboys 10. Monday Night Football, NFL Week 13, Mon Dec 7, 2026, Lumen Field, Seattle.",
+              "sources": [
+                {
+                  "name": "ESPN game page",
+                  "url": "https://www.espn.com/nfl/game/_/gameId/401873108"
+                }
+              ]
+            },
+            {
+              "label": "Records",
+              "value": "Records after the game: Seahawks 7-5, Cowboys 5-8.",
+              "lockQuote": "Records after game: Seahawks 7-5, Cowboys 5-8.",
+              "sources": [
+                {
+                  "name": "ESPN game page",
+                  "url": "https://www.espn.com/nfl/game/_/gameId/401873108"
+                },
+                {
+                  "name": "ESPN recap",
+                  "url": "https://www.espn.com/nfl/recap/_/gameId/401873108"
+                }
+              ]
+            },
+            {
+              "label": "Line score",
+              "value": "Line score: SEA 14-16-0-6, DAL 10-0-0-0. Dallas scored 0 points after the 1st quarter.",
+              "lockQuote": "Line score: SEA 14-16-0-6, DAL 10-0-0-0 -> Dallas scored 0 points after the 1st quarter.",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "ESPN box score",
+                  "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873108"
+                }
+              ]
+            },
+            {
+              "label": "Scoring order",
+              "value": "Scoring order: DAL 7-0, SEA 7-7, DAL 10-7 (Aubrey 29-yd FG, 4:55 Q1), then SEA 14, 21, 27, 30, 33, 36. Seattle scored the final 29 points (29 unanswered) after trailing 10-7.",
+              "lockQuote": "Scoring order: DAL 7-0, SEA 7-7, DAL 10-7 (Aubrey 29-yd FG, 4:55 Q1), then SEA 14, 21, 27, 30, 33, 36 -> Seattle scored the final 29 points (29 unanswered) after trailing 10-7.",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "ESPN game page",
+                  "url": "https://www.espn.com/nfl/game/_/gameId/401873108"
+                }
+              ]
+            },
+            {
+              "label": "First half",
+              "value": "Seattle scored on each of its five first-half possessions, led 30-10 at halftime, and punted only once (3rd quarter).",
+              "lockQuote": "Seattle scored on each of its five first-half possessions, led 30-10 at halftime; punted only once (3rd quarter).",
+              "sources": [
+                {
+                  "name": "ESPN recap",
+                  "url": "https://www.espn.com/nfl/recap/_/gameId/401873108"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "group": "Run game",
+          "items": [
+            {
+              "label": "Team rush",
+              "value": "Seattle: 208 rushing yards on 41 attempts, 5.1 yards per rush.",
+              "lockQuote": "Seattle: 208 rushing yards on 41 attempts, 5.1 yards per rush.",
+              "sources": [
+                {
+                  "name": "ESPN box score",
+                  "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873108"
+                }
+              ]
+            },
+            {
+              "label": "Rushing touchdowns",
+              "value": "Seattle: 4 rushing TDs, the first game with four rushing TDs since Nov. 9, 2014.",
+              "lockQuote": "Seattle: 4 rushing TDs - first game with four rushing TDs since Nov. 9, 2014.",
+              "sources": [
+                {
+                  "name": "ESPN recap",
+                  "url": "https://www.espn.com/nfl/recap/_/gameId/401873108"
+                }
+              ]
+            },
+            {
+              "label": "Zach Charbonnet",
+              "value": "Zach Charbonnet: 23 carries, 111 yards, 2 TD (long 34). First 100-yard game since returning from a torn ACL suffered in January.",
+              "lockQuote": "Zach Charbonnet: 23 carries, 111 yards, 2 TD (long 34); first 100-yard game since returning from a torn ACL suffered in January.",
+              "sources": [
+                {
+                  "name": "ESPN box score",
+                  "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873108"
+                },
+                {
+                  "name": "ESPN recap",
+                  "url": "https://www.espn.com/nfl/recap/_/gameId/401873108"
+                }
+              ]
+            },
+            {
+              "label": "AJ Barner",
+              "value": "AJ Barner (tight end): 2 rushing TDs, both 1-yard tush push plays.",
+              "lockQuote": "AJ Barner (tight end): 2 rushing TDs, both 1-yard tush push plays.",
+              "sources": [
+                {
+                  "name": "ESPN box score",
+                  "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873108"
+                }
+              ]
+            },
+            {
+              "label": "Emanuel Wilson",
+              "value": "Emanuel Wilson: 14 carries, 87 yards.",
+              "lockQuote": "Emanuel Wilson: 14 carries, 87 yards.",
+              "sources": [
+                {
+                  "name": "ESPN box score",
+                  "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873108"
+                }
+              ]
+            },
+            {
+              "label": "Yardage split",
+              "value": "Seattle total yards 336. Dallas: 76 rushing yards on 27 carries (2.8 per rush).",
+              "lockQuote": "Seattle total yards 336; Dallas 76 rushing yards on 27 carries (2.8 per rush).",
+              "sources": [
+                {
+                  "name": "ESPN box score",
+                  "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873108"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "group": "Passing and turnovers",
+          "items": [
+            {
+              "label": "Sam Darnold",
+              "value": "Sam Darnold: 10 of 14, 137 yards, 0 TD, 0 INT. First turnover-free game of the season.",
+              "lockQuote": "Sam Darnold: 10 of 14, 137 yards, 0 TD, 0 INT; first turnover-free game of the season.",
+              "sources": [
+                {
+                  "name": "ESPN box score",
+                  "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873108"
+                },
+                {
+                  "name": "ESPN recap",
+                  "url": "https://www.espn.com/nfl/recap/_/gameId/401873108"
+                }
+              ]
+            },
+            {
+              "label": "Turnovers",
+              "value": "Dallas turnovers: 3 (Dak Prescott 2 INT + 1 lost fumble). Seattle turnovers: 0.",
+              "lockQuote": "Dallas turnovers: 3 (Dak Prescott 2 INT + 1 lost fumble). Seattle turnovers: 0.",
+              "sources": [
+                {
+                  "name": "ESPN box score",
+                  "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873108"
+                }
+              ]
+            },
+            {
+              "label": "Dak Prescott",
+              "value": "Dak Prescott: 16 of 24, 193 yards, 1 TD, 2 INT. 67-yd TD pass to CeeDee Lamb on the first possession.",
+              "lockQuote": "Dak Prescott: 16 of 24, 193 yards, 1 TD, 2 INT. 67-yd TD pass to CeeDee Lamb on first possession.",
+              "sources": [
+                {
+                  "name": "ESPN box score",
+                  "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873108"
+                }
+              ]
+            },
+            {
+              "label": "Red zone",
+              "value": "Red zone: SEA 4-6, DAL 0-2.",
+              "lockQuote": "Red zone: SEA 4-6, DAL 0-2.",
+              "sources": [
+                {
+                  "name": "ESPN box score",
+                  "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873108"
+                }
+              ]
+            },
+            {
+              "label": "Takeaways",
+              "value": "INTs by Devon Witherspoon (49-yd return) and Uchenna Nwosu (38-yd return). Dante Fowler Jr. forced a fumble, Byron Murphy II recovered.",
+              "lockQuote": "INTs by Devon Witherspoon (49-yd return) and Uchenna Nwosu (38-yd return); Dante Fowler Jr. forced fumble, Byron Murphy II recovered.",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "ESPN box score",
+                  "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873108"
+                },
+                {
+                  "name": "ESPN recap",
+                  "url": "https://www.espn.com/nfl/recap/_/gameId/401873108"
+                }
+              ]
+            },
+            {
+              "label": "Dallas drive",
+              "value": "Dallas 19-play, 83-yard, 11:16 drive ended in a Witherspoon INT near the goal line, no points.",
+              "lockQuote": "Dallas 19-play, 83-yard, 11:16 drive ended in Witherspoon INT near the goal line, no points.",
+              "sources": [
+                {
+                  "name": "ESPN recap",
+                  "url": "https://www.espn.com/nfl/recap/_/gameId/401873108"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QLtUDkFpsBk",
+      "slug": "vikings-9-3-defense",
+      "title": "How the Vikings Went 9-3 With Defense: 44 Sacks, 16.0 PPG Allowed | NFL Stats Breakdown",
+      "date": "2026-12-07",
+      "format": "long",
+      "statsLock": "stats_lock_long_2026-12-07.txt",
+      "summary": "Minnesota is 9-3 through Week 13. The defense has allowed 16.0 points per game and has 44 sacks, 1st in the NFL. The cards below are the figures locked for this breakdown.",
+      "description": "How the Vikings went 9-3 through Week 13: 16.0 points per game allowed, 44 sacks, and the locked defensive breakdown with sources.",
+      "highlights": [
+        {
+          "value": "9-3",
+          "label": "Record",
+          "detail": "through Week 13"
+        },
+        {
+          "value": "16.0",
+          "label": "PPG allowed",
+          "detail": "192 points, ranked 2nd"
+        },
+        {
+          "value": "44",
+          "label": "Sacks",
+          "detail": "1st in the NFL"
+        }
+      ],
+      "stats": [
+        {
+          "group": "Record",
+          "items": [
+            {
+              "label": "Games played",
+              "value": "All 2026 regular season through Week 13 (MIN has played 12 games; bye Week 6).",
+              "lockQuote": "All 2026 regular season through Week 13 (MIN has played 12 games; bye Week 6).",
+              "sources": [
+                {
+                  "name": "ESPN Vikings schedule",
+                  "url": "https://www.espn.com/nfl/team/schedule/_/name/min/minnesota-vikings"
+                }
+              ]
+            },
+            {
+              "label": "Results",
+              "value": "Vikings 9-3. Results: W1 GB W 39-22 | W2 @CHI W 9-3 | W3 @TB W 23-16 | W4 MIA W 15-10 | W5 @NO W 23-13 | W7 IND W 16-10",
+              "lockQuote": "Vikings 9-3. Results: W1 GB W 39-22 | W2 @CHI W 9-3 | W3 @TB W 23-16 | W4 MIA W 15-10 | W5 @NO W 23-13 | W7 IND W 16-10 |",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "ESPN Vikings schedule",
+                  "url": "https://www.espn.com/nfl/team/schedule/_/name/min/minnesota-vikings"
+                }
+              ]
+            },
+            {
+              "label": "Results, continued",
+              "value": "W8 @DET L 15-19 | W9 BUF L 6-23 | W10 @GB W 30-10 | W11 @SF L 10-35 (ESPN: SF home, Estadio Banorte, Mexico City) | W12 ATL W 28-14 | W13 CAR W 30-17",
+              "lockQuote": "W8 @DET L 15-19 | W9 BUF L 6-23 | W10 @GB W 30-10 | W11 @SF L 10-35 (ESPN: SF home, Estadio Banorte, Mexico City) | W12 ATL W 28-14 | W13 CAR W 30-17",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "ESPN Vikings schedule",
+                  "url": "https://www.espn.com/nfl/team/schedule/_/name/min/minnesota-vikings"
+                }
+              ]
+            },
+            {
+              "label": "Points",
+              "value": "Points scored 244 (20.3 per game, ESPN rank 22nd). Points allowed 192 (16.0 per game). Point differential +52.",
+              "lockQuote": "Points scored 244 (20.3 per game, ESPN rank 22nd); points allowed 192 (16.0 per game); point differential +52",
+              "sources": [
+                {
+                  "name": "ESPN Vikings team stats",
+                  "url": "https://www.espn.com/nfl/team/stats/_/name/min/minnesota-vikings"
+                }
+              ]
+            },
+            {
+              "label": "One-score games",
+              "value": "One-score games (decided by 8 or fewer): 4-1 (W 9-3, 23-16, 15-10, 16-10; L 15-19).",
+              "lockQuote": "one-score games (decided by 8 or fewer): 4-1 (W 9-3, 23-16, 15-10, 16-10; L 15-19)",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "ESPN Vikings schedule",
+                  "url": "https://www.espn.com/nfl/team/schedule/_/name/min/minnesota-vikings"
+                }
+              ]
+            },
+            {
+              "label": "Points allowed, by game",
+              "value": "Allowed 17 or fewer points in 8 games: 8-0 in those. Allowed 19+ in 4 games: 1-3 (the win: 39-22 vs GB).",
+              "lockQuote": "allowed 17 or fewer points in 8 games -> 8-0 in those; allowed 19+ in 4 games -> 1-3 (the win: 39-22 vs GB)",
+              "sources": [
+                {
+                  "name": "ESPN Vikings schedule",
+                  "url": "https://www.espn.com/nfl/team/schedule/_/name/min/minnesota-vikings"
+                }
+              ]
+            },
+            {
+              "label": "Wins and losses",
+              "value": "In 9 wins the defense allowed 17 or fewer in 8 of them. 3 losses: allowed 19, 23, 35.",
+              "lockQuote": "in 9 wins the defense allowed 17 or fewer in 8 of them; 3 losses: allowed 19, 23, 35",
+              "sources": [
+                {
+                  "name": "ESPN Vikings schedule",
+                  "url": "https://www.espn.com/nfl/team/schedule/_/name/min/minnesota-vikings"
+                }
+              ]
+            },
+            {
+              "label": "Start",
+              "value": "Starting 6-1 (through Week 8: 6-0, then L at DET = 6-1). Bills.com, Nov 5: \"Both squads ... 6-1 records\".",
+              "lockQuote": "Starting 6-1 (through Week 8 per R1: 6-0 then L at DET = 6-1). Bills.com Nov 5: \"Both squads ... 6-1 records\".",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "ESPN Vikings schedule",
+                  "url": "https://www.espn.com/nfl/team/schedule/_/name/min/minnesota-vikings"
+                },
+                {
+                  "name": "Bills.com",
+                  "url": "https://www.buffalobills.com/news/there-aren-t-any-weaknesses-how-the-bills-offense-is-preparing-to-face-the-blitz-heavy-minnesota-vikings"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "group": "Scoring defense",
+          "items": [
+            {
+              "label": "Opponent points",
+              "value": "Opponent points per game 16.0, ranked 2nd (1 Kansas City 15.5; 3 Seattle 17.1; 4 Jacksonville 17.8; 5 Pittsburgh 18.0).",
+              "lockQuote": "Opponent points per game 16.0, ranked 2nd (1 Kansas City 15.5; 3 Seattle 17.1; 4 Jacksonville 17.8; 5 Pittsburgh 18.0)",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "TeamRankings",
+                  "url": "https://www.teamrankings.com/nfl/stat/opponent-points-per-game"
+                }
+              ]
+            },
+            {
+              "label": "Opponent yards",
+              "value": "Opponent yards per game 286.7, ranked 2nd (Seattle 1st, 246.3).",
+              "lockQuote": "Opponent yards per game 286.7, ranked 2nd (Seattle 1st, 246.3)",
+              "sources": [
+                {
+                  "name": "TeamRankings",
+                  "url": "https://www.teamrankings.com/nfl/stat/opponent-yards-per-game"
+                }
+              ]
+            },
+            {
+              "label": "Third down",
+              "value": "Opponent 3rd-down conversion 31.79% (~31.8%), ranked 2nd (Chicago 1st, 26.28% ~26.3%; 3rd Jacksonville 32.24% ~32.2%).",
+              "lockQuote": "Opponent 3rd-down conversion 31.79% (~31.8%), ranked 2nd (Chicago 1st, 26.28% ~26.3%; 3rd Jacksonville 32.24% ~32.2%)",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "TeamRankings",
+                  "url": "https://www.teamrankings.com/nfl/stat/opponent-third-down-conversion-pct"
+                }
+              ]
+            },
+            {
+              "label": "Third down, cross-check",
+              "value": "ESPN box scores: opponents 48 of 151 on third down = 31.79%.",
+              "lockQuote": "opponents 48 of 151 on third down = 31.79%",
+              "sources": [
+                {
+                  "name": "ESPN box scores"
+                }
+              ]
+            },
+            {
+              "label": "Red zone",
+              "value": "Opponent red-zone TD rate 44.83% (~44.8%), ranked 5th.",
+              "lockQuote": "Opponent red-zone TD rate 44.83% (~44.8%), ranked 5th",
+              "sources": [
+                {
+                  "name": "TeamRankings",
+                  "url": "https://www.teamrankings.com/nfl/stat/opponent-red-zone-scoring-pct"
+                }
+              ]
+            },
+            {
+              "label": "Week 11 vs SF",
+              "value": "Week 11 vs SF: 49ers 4-for-4 in the red zone; Vikings 1 sack.",
+              "lockQuote": "Week 11 vs SF: 49ers 4-for-4 in red zone; Vikings 1 sack",
+              "sources": [
+                {
+                  "name": "ESPN box score",
+                  "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873077"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "group": "EPA and success rate",
+          "items": [
+            {
+              "label": "Window",
+              "value": "2026 weeks 1-13, all downs, no WP filter.",
+              "lockQuote": "2026 weeks 1-13, all downs, no WP filter",
+              "sources": [
+                {
+                  "name": "rbsdm.com",
+                  "url": "https://rbsdm.com/stats/stats/"
+                }
+              ]
+            },
+            {
+              "label": "Defensive EPA",
+              "value": "Defensive EPA/play -0.075, ranked 2nd of 32 (KC -0.081 1st; SEA -0.072 3rd).",
+              "lockQuote": "Defensive EPA/play -0.075, ranked 2nd of 32 (KC -0.081 1st; SEA -0.072 3rd)",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "rbsdm.com",
+                  "url": "https://rbsdm.com/stats/stats/"
+                }
+              ]
+            },
+            {
+              "label": "Success rate allowed",
+              "value": "Defensive success rate allowed 40.3%, ranked 2nd (SEA 39.3% 1st).",
+              "lockQuote": "Defensive success rate allowed 40.3%, ranked 2nd (SEA 39.3% 1st)",
+              "sources": [
+                {
+                  "name": "rbsdm.com",
+                  "url": "https://rbsdm.com/stats/stats/"
+                }
+              ]
+            },
+            {
+              "label": "Pass and rush EPA",
+              "value": "Defense vs dropbacks EPA/play -0.088, ranked 1st; vs rushes -0.057, ranked 11th.",
+              "lockQuote": "Defense vs dropbacks EPA/play -0.088, ranked 1st; vs rushes -0.057, ranked 11th",
+              "sources": [
+                {
+                  "name": "rbsdm.com",
+                  "url": "https://rbsdm.com/stats/stats/"
+                }
+              ]
+            },
+            {
+              "label": "Offensive EPA",
+              "value": "Offensive EPA/play -0.050, ranked 27th; offensive success rate 42.3%, ranked 24th.",
+              "lockQuote": "Offensive EPA/play -0.050, ranked 27th; offensive success rate 42.3%, ranked 24th",
+              "sources": [
+                {
+                  "name": "rbsdm.com",
+                  "url": "https://rbsdm.com/stats/stats/"
+                }
+              ]
+            },
+            {
+              "label": "Patriots EPA",
+              "value": "Patriots: offense EPA/play +0.046, ranked 11th (season, includes Drake Maye starts). Defense EPA/play ranked 17th.",
+              "lockQuote": "Patriots: offense EPA/play +0.046, ranked 11th (season, includes Drake Maye starts); defense EPA/play ranked 17th",
+              "sources": [
+                {
+                  "name": "rbsdm.com",
+                  "url": "https://rbsdm.com/stats/stats/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "group": "Pass rush and takeaways",
+          "items": [
+            {
+              "label": "Sacks",
+              "value": "44 sacks, 1st in the NFL; Detroit 2nd with 41.",
+              "lockQuote": "44 sacks, 1st in NFL; Detroit 2nd with 41",
+              "sources": [
+                {
+                  "name": "ESPN defensive team stats",
+                  "url": "https://www.espn.com/nfl/stats/team/_/view/defense"
+                }
+              ]
+            },
+            {
+              "label": "Tackles for loss",
+              "value": "80 tackles for loss, ranked 2nd.",
+              "lockQuote": "80 tackles for loss, ranked 2nd",
+              "sources": [
+                {
+                  "name": "ESPN Vikings team stats",
+                  "url": "https://www.espn.com/nfl/team/stats/_/name/min/minnesota-vikings"
+                }
+              ]
+            },
+            {
+              "label": "Takeaways",
+              "value": "21 takeaways, ranked 3rd; 13 interceptions (tied 3rd); 8 fumble recoveries.",
+              "lockQuote": "21 takeaways, ranked 3rd; 13 interceptions (tied 3rd); 8 fumble recoveries",
+              "sources": [
+                {
+                  "name": "ESPN Vikings team stats",
+                  "url": "https://www.espn.com/nfl/team/stats/_/name/min/minnesota-vikings"
+                }
+              ]
+            },
+            {
+              "label": "Turnover margin",
+              "value": "13 giveaways; turnover differential +8, ranked 2nd.",
+              "lockQuote": "13 giveaways; turnover differential +8, ranked 2nd",
+              "sources": [
+                {
+                  "name": "ESPN Vikings team stats",
+                  "url": "https://www.espn.com/nfl/team/stats/_/name/min/minnesota-vikings"
+                }
+              ]
+            },
+            {
+              "label": "Sacks by game",
+              "value": "Sacks by game (ESPN box scores): 4,4,6,2,1,4,4,4,8,1,3,3 (W1..W13, no W6) = 44.",
+              "lockQuote": "Sacks by game (ESPN box scores): 4,4,6,2,1,4,4,4,8,1,3,3 (W1..W13, no W6) = 44",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "ESPN Vikings schedule",
+                  "url": "https://www.espn.com/nfl/team/schedule/_/name/min/minnesota-vikings"
+                }
+              ]
+            },
+            {
+              "label": "Takeaways by game",
+              "value": "Takeaways by game: 2,2,2,1,3,1,1,1,4,0,4,0 = 21.",
+              "lockQuote": "Takeaways by game: 2,2,2,1,3,1,1,1,4,0,4,0 = 21",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "ESPN Vikings schedule",
+                  "url": "https://www.espn.com/nfl/team/schedule/_/name/min/minnesota-vikings"
+                }
+              ]
+            },
+            {
+              "label": "Sack leaders",
+              "value": "Andrew Van Ginkel 10, Dallas Turner 8, Eric Wilson 6, Blake Cashman 4.5, Jalen Redmond 4.5. 12 different players have at least half a sack.",
+              "lockQuote": "Andrew Van Ginkel 10, Dallas Turner 8, Eric Wilson 6, Blake Cashman 4.5, Jalen Redmond 4.5; 12 different players have at least half a sack",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "ESPN Vikings schedule",
+                  "url": "https://www.espn.com/nfl/team/schedule/_/name/min/minnesota-vikings"
+                }
+              ]
+            },
+            {
+              "label": "Interceptions",
+              "value": "INT leader: Byron Murphy Jr. 5.",
+              "lockQuote": "INT leader: Byron Murphy Jr. 5",
+              "sources": [
+                {
+                  "name": "ESPN Vikings schedule",
+                  "url": "https://www.espn.com/nfl/team/schedule/_/name/min/minnesota-vikings"
+                }
+              ]
+            },
+            {
+              "label": "Week 10 at GB",
+              "value": "Week 10 at GB: Vikings won 30-10, 8 sacks, 4 takeaways.",
+              "lockQuote": "Week 10 at GB: Vikings won 30-10, 8 sacks, 4 takeaways",
+              "sources": [
+                {
+                  "name": "ESPN box score",
+                  "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873060"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "group": "Scheme",
+          "items": [
+            {
+              "label": "Blitz rate",
+              "value": "Through the first 7 games, blitzed on 73.6% of dropbacks (TruMedia). Bills.com, Nov 5, 2026, called it the highest for a team in the Next Gen Stats era (since 2016) \"by a wide margin.\" Single-game record blitz rate 89.7% in Week 8 (85.2% in Week 7). Pressure rate 46.4%, leading the NFL.",
+              "lockQuote": "Through first 7 games, blitzed on 73.6% of dropbacks (TruMedia) - highest for a team in Next Gen Stats era (since 2016) \"by a wide margin\"; single-game record blitz rate 89.7% in Week 8 (85.2% in Week 7); pressure rate 46.4% leading NFL - Buffalo Bills.com, Nov 5, 2026",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "Bills.com",
+                  "url": "https://www.buffalobills.com/news/there-aren-t-any-weaknesses-how-the-bills-offense-is-preparing-to-face-the-blitz-heavy-minnesota-vikings"
+                }
+              ]
+            },
+            {
+              "label": "Five or more rushers",
+              "value": "Entering Week 11: rushed 5+ on 68.9% of defensive pass plays. Next-closest: NY Giants 40.3%. NBC Sports Bay Area, Nov 19, 2026.",
+              "lockQuote": "Entering Week 11: rushed 5+ on 68.9% of defensive pass plays; next-closest NY Giants 40.3% - NBC Sports Bay Area, Nov 19, 2026",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "NBC Sports Bay Area",
+                  "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/kyle-shanahan-brian-flores-unique-week-11/1981504/"
+                }
+              ]
+            },
+            {
+              "label": "Coordinator",
+              "value": "Defensive coordinator Brian Flores. Shanahan quote: \"when you play against Brian, it's 70 straight plays of that.\"",
+              "lockQuote": "Defensive coordinator Brian Flores (both articles). Shanahan quote: \"when you play against Brian, it's 70 straight plays of that.\"",
+              "sources": [
+                {
+                  "name": "NBC Sports Bay Area",
+                  "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/kyle-shanahan-brian-flores-unique-week-11/1981504/"
+                },
+                {
+                  "name": "Bills.com",
+                  "url": "https://www.buffalobills.com/news/there-aren-t-any-weaknesses-how-the-bills-offense-is-preparing-to-face-the-blitz-heavy-minnesota-vikings"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "group": "Offense",
+          "items": [
+            {
+              "label": "Yards and red zone",
+              "value": "313.8 yards per game, ranked 26th. Red-zone TD rate 46.88% (~47%), ranked 26th. 27 field goals made.",
+              "lockQuote": "313.8 yards per game, ranked 26th; red-zone TD rate 46.88% (~47%), ranked 26th; 27 field goals made",
+              "sources": [
+                {
+                  "name": "ESPN Vikings team stats",
+                  "url": "https://www.espn.com/nfl/team/stats/_/name/min/minnesota-vikings"
+                }
+              ]
+            },
+            {
+              "label": "Quarterbacks",
+              "value": "Quarterbacks with pass attempts in 2026: Carson Wentz, Kyler Murray, Max Brosmer, Kirk Cousins.",
+              "lockQuote": "Quarterbacks with pass attempts in 2026 (ESPN box scores): Carson Wentz, Kyler Murray, Max Brosmer, Kirk Cousins",
+              "sources": [
+                {
+                  "name": "ESPN Vikings schedule",
+                  "url": "https://www.espn.com/nfl/team/schedule/_/name/min/minnesota-vikings"
+                }
+              ]
+            },
+            {
+              "label": "Kirk Cousins",
+              "value": "Kirk Cousins has started since Week 10 (acquired at the trade deadline, SI). Vikings are 3-1 in Weeks 10-13.",
+              "lockQuote": "Kirk Cousins has started since Week 10 (acquired at trade deadline, SI); Vikings 3-1 in Weeks 10-13",
+              "sources": [
+                {
+                  "name": "SI",
+                  "url": "https://www.si.com/betting/vikings-vs-patriots-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+                },
+                {
+                  "name": "ESPN Vikings schedule",
+                  "url": "https://www.espn.com/nfl/team/schedule/_/name/min/minnesota-vikings"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "group": "Carolina",
+          "items": [
+            {
+              "label": "Week",
+              "value": "Week 13 vs Carolina.",
+              "lockQuote": "WEEK 13 vs CAROLINA",
+              "sources": [
+                {
+                  "name": "ESPN box score",
+                  "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873106"
+                }
+              ]
+            },
+            {
+              "label": "Final line",
+              "value": "Vikings 30, Panthers 17. MIN 499 total yards. CAR 285 total yards. 3 sacks of Bryce Young. CAR 2 of 10 on third down. 0 takeaways.",
+              "lockQuote": "Vikings 30, Panthers 17; MIN 499 total yards; CAR 285 total yards; 3 sacks of Bryce Young; CAR 2 of 10 on third down; 0 takeaways",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "ESPN box score",
+                  "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873106"
+                }
+              ]
+            },
+            {
+              "label": "Passing",
+              "value": "Kirk Cousins 28 of 42, 382 yards, 2 TD, 1 INT. Justin Jefferson 13 catches, 219 yards, 1 TD.",
+              "lockQuote": "Kirk Cousins 28 of 42, 382 yards, 2 TD, 1 INT; Justin Jefferson 13 catches, 219 yards, 1 TD",
+              "sources": [
+                {
+                  "name": "ESPN box score",
+                  "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873106"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "group": "Thursday at New England",
+          "items": [
+            {
+              "label": "Kickoff",
+              "value": "Thu Dec 10, 2026, 8:15 PM ET, Gillette Stadium, Prime Video. Patriots 7-5.",
+              "lockQuote": "Thu Dec 10, 2026, 8:15 PM ET, Gillette Stadium, Prime Video; Patriots 7-5",
+              "sources": [
+                {
+                  "name": "ESPN game page",
+                  "url": "https://www.espn.com/nfl/game/_/gameId/401873109"
+                }
+              ]
+            },
+            {
+              "label": "Tommy DeVito",
+              "value": "Tommy DeVito (starting; Drake Maye out): sacked 12 times on 79 pass attempts this season. Week 13 vs BUF: sacked 6 times for 43 yards, 19/25, 265 yds, 2 TD, 0 INT. Patriots won 26-24.",
+              "lockQuote": "Tommy DeVito (starting; Drake Maye out): season sacked 12 times on 79 pass attempts; Week 13 vs BUF sacked 6 times for 43 yards, 19/25, 265 yds, 2 TD, 0 INT, Patriots won 26-24",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "ESPN player gamelog",
+                  "url": "https://www.espn.com/nfl/player/gamelog/_/id/4240391/tommy-devito"
+                },
+                {
+                  "name": "ESPN box score",
+                  "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873105"
+                }
+              ]
+            },
+            {
+              "label": "Patriots sacks allowed",
+              "value": "Patriots offense has allowed 33 sacks.",
+              "lockQuote": "Patriots offense has allowed 33 sacks (ESPN team stats, src/team17.json)",
+              "sources": [
+                {
+                  "name": "ESPN team stats"
+                }
+              ]
+            },
+            {
+              "label": "Injuries",
+              "value": "Injuries as of Dec 7, ESPN game page: Andrew Van Ginkel questionable (shoulder), Blake Cashman out (back).",
+              "lockQuote": "Injuries (ESPN game page, Dec 7): MIN Andrew Van Ginkel questionable (shoulder), Blake Cashman out (back)",
+              "sources": [
+                {
+                  "name": "ESPN game page",
+                  "url": "https://www.espn.com/nfl/game/_/gameId/401873109"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "group": "Playoff picture",
+          "items": [
+            {
+              "label": "NFC",
+              "value": "NFC North: Bears 10-2, Lions 9-3, Vikings 9-3, Packers 7-5. Vikings currently the NFC 6th seed. 49ers 11-1 are the NFC 1st seed.",
+              "lockQuote": "NFC North: Bears 10-2, Lions 9-3, Vikings 9-3, Packers 7-5. Vikings currently NFC 6th seed. 49ers 11-1 are NFC 1st seed.",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "ESPN standings",
+                  "url": "https://www.espn.com/nfl/standings"
+                }
+              ]
+            },
+            {
+              "label": "Division record",
+              "value": "Vikings division record 3-1.",
+              "lockQuote": "Vikings division record 3-1",
+              "sources": [
+                {
+                  "name": "ESPN standings",
+                  "url": "https://www.espn.com/nfl/standings"
+                }
+              ]
+            },
+            {
+              "label": "Remaining",
+              "value": "Remaining: @NE (7-5), DET (9-3), WSH (5-6-1), @NYJ (4-8), CHI (10-2).",
+              "lockQuote": "Remaining: @NE (7-5), DET (9-3), WSH (5-6-1), @NYJ (4-8), CHI (10-2)",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "ESPN standings",
+                  "url": "https://www.espn.com/nfl/standings"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hSddLLtlu-s",
+      "slug": "vikings-44-sacks-tnf",
+      "title": "Vikings' #1 Pass Rush (44 Sacks) vs Backup QB Tommy DeVito | TNF Week 14",
+      "date": "2026-12-07",
+      "format": "short",
+      "statsLock": "stats_lock_daily_2026-12-07.txt",
+      "summary": "Thursday night, Week 14: the Vikings' pass rush is at 44 sacks, 1st in the NFL through Week 13, and Tommy DeVito is starting with Drake Maye listed out. The Patriots are 7-5 and have allowed 33 sacks. These are the figures locked for this short.",
+      "description": "TNF Week 14: Vikings pass rush at 44 sacks, 1st in the NFL, versus Tommy DeVito. Patriots are 7-5. Locked figures and sources.",
+      "highlights": [
+        {
+          "value": "44",
+          "label": "Sacks",
+          "detail": "1st in the NFL through Week 13"
+        },
+        {
+          "value": "16.0",
+          "label": "PPG allowed",
+          "detail": "192 points in 12 games"
+        },
+        {
+          "value": "12",
+          "label": "Times sacked",
+          "detail": "DeVito, on 79 pass attempts"
+        }
+      ],
+      "stats": [
+        {
+          "group": "The game",
+          "items": [
+            {
+              "label": "Matchup",
+              "value": "Vikings at Patriots, Thursday Dec 10, 2026, 8:15 PM ET / 5:15 PM PT, Gillette Stadium, Prime Video, NFL Week 14",
+              "lockQuote": "Vikings at Patriots, Thursday Dec 10, 2026, 8:15 PM ET / 5:15 PM PT, Gillette Stadium, Prime Video, NFL Week 14",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "ESPN game page",
+                  "url": "https://www.espn.com/nfl/game/_/gameId/401873109"
+                }
+              ]
+            },
+            {
+              "label": "Records",
+              "value": "Vikings 9-3, Patriots 7-5",
+              "lockQuote": "Records: Vikings 9-3, Patriots 7-5",
+              "sources": [
+                {
+                  "name": "ESPN Vikings",
+                  "url": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
+                },
+                {
+                  "name": "ESPN Patriots",
+                  "url": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "group": "Vikings pass rush",
+          "items": [
+            {
+              "label": "Sacks",
+              "value": "Vikings defense: 44 sacks, ranked 1st in the NFL (through Week 13)",
+              "lockQuote": "Vikings defense: 44 sacks, ranked 1st in the NFL (through Week 13)",
+              "sources": [
+                {
+                  "name": "ESPN defensive team stats",
+                  "url": "https://www.espn.com/nfl/stats/team/_/view/defense"
+                }
+              ]
+            },
+            {
+              "label": "Next team",
+              "value": "2nd-most: Detroit Lions, 41 sacks. The Vikings lead by 3.",
+              "lockQuote": "2nd-most: Detroit Lions, 41 sacks  (=> Vikings lead by 3)",
+              "sources": [
+                {
+                  "name": "ESPN defensive team stats",
+                  "url": "https://www.espn.com/nfl/stats/team/_/view/defense"
+                }
+              ]
+            },
+            {
+              "label": "How it reached 44",
+              "value": "41 sacks entering Week 13 + 3 sacks of Bryce Young in a 30-17 win over Carolina in Week 13 = 44",
+              "lockQuote": "41 sacks entering Week 13 + 3 sacks of Bryce Young in a 30-17 win over Carolina in Week 13 = 44",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "ESPN box score",
+                  "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873106"
+                }
+              ]
+            },
+            {
+              "label": "Points allowed",
+              "value": "Vikings allow 16.0 points per game (192 points in 12 games)",
+              "lockQuote": "Vikings allow 16.0 points per game (192 points in 12 games)",
+              "sources": [
+                {
+                  "name": "ESPN Vikings",
+                  "url": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "group": "Tommy DeVito and the Patriots",
+          "items": [
+            {
+              "label": "Sacks allowed",
+              "value": "Patriots offense: 33 sacks allowed in 2026 (through Week 13)",
+              "lockQuote": "Patriots offense: 33 sacks allowed in 2026 (through Week 13)",
+              "sources": [
+                {
+                  "name": "ESPN offensive team stats",
+                  "url": "https://www.espn.com/nfl/stats/team/_/view/offense"
+                }
+              ]
+            },
+            {
+              "label": "Week 13 vs Buffalo",
+              "value": "Week 13, Patriots 26, Bills 24: DeVito sacked 6 times for 43 yards lost; 19 of 25, 265 yards, 2 TD, 0 INT",
+              "lockQuote": "Week 13, Patriots 26, Bills 24: DeVito sacked 6 times for 43 yards lost; 19 of 25, 265 yards, 2 TD, 0 INT",
+              "wide": true,
+              "sources": [
+                {
+                  "name": "ESPN box score",
+                  "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873105"
+                }
+              ]
+            },
+            {
+              "label": "Season",
+              "value": "DeVito 2026 season: sacked 12 times on 79 pass attempts (5 TD, 2 INT)",
+              "lockQuote": "DeVito 2026 season: sacked 12 times on 79 pass attempts (5 TD, 2 INT)",
+              "sources": [
+                {
+                  "name": "ESPN player gamelog",
+                  "url": "https://www.espn.com/nfl/player/gamelog/_/id/4240391/tommy-devito"
+                }
+              ]
+            },
+            {
+              "label": "Starter",
+              "value": "Drake Maye: listed OUT (injured). DeVito is the starter.",
+              "lockQuote": "Drake Maye: listed OUT (injured); DeVito is the starter",
+              "sources": [
+                {
+                  "name": "ESPN Patriots roster",
+                  "url": "https://www.espn.com/nfl/team/roster/_/name/ne/new-england-patriots"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
