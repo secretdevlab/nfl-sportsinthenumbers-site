@@ -14,6 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "videos.json"
 SITE = "https://nfl.sportsinthenumbers.com"
+PARENT_SITE = "https://sportsinthenumbers.com"
 # One measurement ID for every page. scripts/build.py injects the snippet.
 GA_MEASUREMENT_ID = "G-GXXD6KZLJ0"
 
@@ -163,6 +164,7 @@ def header(prefix: str, channel: dict, current: str) -> str:
     <nav class="nav" aria-label="Primary">
       {nav(home, "Home", "home")}
       {nav(about, "About", "about")}
+      <a class="nav-parent" href="{PARENT_SITE}" rel="noopener noreferrer"><span class="nav-parent-full">Sports In The Numbers</span><span class="nav-parent-short">All sports ↗</span></a>
       <a class="btn" href="{esc(channel["subscribeUrl"])}" rel="noopener noreferrer">Subscribe</a>
     </nav>
   </div>
@@ -175,6 +177,7 @@ def footer(prefix: str, channel: dict) -> str:
   <div class="wrap footer-inner">
     <div>
       <p class="footer-name">Football In the Numbers</p>
+      <p class="parent-site"><a href="{PARENT_SITE}" rel="noopener noreferrer">Part of Sports In The Numbers</a></p>
       <p class="disclosure">{esc(DISCLOSURE)}</p>
     </div>
     <div>

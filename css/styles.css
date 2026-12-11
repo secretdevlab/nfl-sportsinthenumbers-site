@@ -209,6 +209,10 @@ a:hover {
   color: var(--orange-text);
 }
 
+.nav-parent-full {
+  display: none;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -680,6 +684,10 @@ h3 {
   font-size: 1.15rem;
 }
 
+.parent-site {
+  margin: 0.25rem 0 0.45rem;
+}
+
 .disclosure {
   margin: 0;
   max-width: 75ch;
@@ -704,6 +712,14 @@ h3 {
 }
 
 @media (min-width: 720px) {
+  .nav-parent-full {
+    display: inline;
+  }
+
+  .nav-parent-short {
+    display: none;
+  }
+
   .intro {
     padding: 1.7rem 1.6rem 1.5rem;
     margin-top: -3.2rem;
